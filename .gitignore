@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment (recreate with `uv sync`)
+.venv/
+
+# Build and tool output
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Uploaded files
+local-data/
+
+# Local settings and secrets (copy .env.example)
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
