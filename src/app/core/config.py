@@ -34,6 +34,12 @@ class Settings(BaseSettings):
     profile_image_dir: Path = Path("local-data/profile-images")
     max_image_size_mb: int = Field(default=2, gt=0)
 
+    # model settings
+    ollama_base_url: str = "http://localhost:12434"
+    model_name: str = "ai/qwen3:8B-Q4_K_M"
+    ollama_temperature: float = 0.7
+    max_tokens: int = 2048
+
 
 @lru_cache
 def get_settings() -> Settings:
