@@ -6,5 +6,6 @@ needed: Alembic's env.py and the tests. Add each new feature's models here.
 
 from app.db.base import Base
 from app.job.models import Job
+from app.job_collector.model import ApplyMode, JobCollectorModel
 
-__all__ = ["Base", "Job"]
+__all__ = ["ApplyMode", "Base", "Job", "JobCollectorModel"]

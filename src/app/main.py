@@ -8,6 +8,7 @@ from app.core.exception_handlers import register_exception_handlers
 from app.db.models import Base
 from app.db.session import engine
 from app.job.router import job_router
+from app.job_collector.router import job_collector_router
 
 settings = get_settings()
 
@@ -32,6 +33,7 @@ app = FastAPI(
 register_exception_handlers(app)
 
 app.include_router(job_router, prefix="/api/v1")
+app.include_router(job_collector_router, prefix="/api/v1")
 
 
 @app.get("/")
