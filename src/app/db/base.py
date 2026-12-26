@@ -18,6 +18,7 @@ NAMING_CONVENTION = {
 
 
 class Base(DeclarativeBase):
+    # Bind the naming convention to all tables so constraint names stay consistent.
     metadata = MetaData(naming_convention=NAMING_CONVENTION)
 
 
